@@ -1,0 +1,15 @@
+name: boxingml
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - pip:
+    - mediapipe>=0.10.0
+    - opencv-python>=4.8.0
+    - numpy>=1.24.0
+    - pygame>=2.5.0
+    - pyautogui>=0.9.54
+    - pygetwindow>=0.0.9
+    - pywin32>=306
